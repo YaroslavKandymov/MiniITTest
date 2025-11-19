@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08f08fcfd8bc4273a41db12bded643a8, type: 3}
+  m_Name: ConfigsInstaller
+  m_EditorClassIdentifier: 
+  _areaData: {fileID: 11400000, guid: 30b1cc045b731b447a3bafccaee4cc03, type: 2}
+  _itemMoverData: {fileID: 11400000, guid: f86045cb153f02f4c98236b2a6ff04e8, type: 2}
+  _itemsHierarchy: {fileID: 11400000, guid: 67423dddd5ddd594682e7baa291f4631, type: 2}
+  _spawnerData: {fileID: 11400000, guid: 1801dd96580ba7e49bf18e7135303b51, type: 2}
+  _inputSystemData: {fileID: 11400000, guid: 2980245beb58402498ec154ca4755f3e, type: 2}
+  _soundData: {fileID: 11400000, guid: d95dcb6ec70af36479385b4692bc4852, type: 2}
